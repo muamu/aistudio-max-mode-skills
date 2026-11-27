@@ -1,12 +1,12 @@
 # AI Studio Max Mode Skills
 
-Max Mode turns "it compiles, so it's done" into a closed loop: lock the acceptance criteria, unit-test the pure logic, build the whole feature set, audit it in a real browser, critique the result like a designer, then fix and re-verify.  
-It targets what static checks miss — uncaught console errors, broken user journeys, layout and contrast defects, and regressions in flows you never touched.  
-Use it when shipping a complete web app, a complex interactive workflow, or a critical refactor that needs the running page inspected before you call it finished.
+This repository replicates the skill that ships inside Google AI Studio's Max Mode, built for long-horizon wish-style coding: describe the outcome you want, and the agent carries it from verification plan to unit tests, full build, and live browser audit.  
+It has not been field-tested yet, so treat it as an early replica.  
+Enable it when shipping a complete web app, a complex interactive workflow, or a critical refactor.
 
-Max Mode 把「编译过就算完成」换成一条闭环：先锁验收标准，给纯逻辑写单测，一次把功能做全，拉真实浏览器巡检，用设计师视角挑毛病，再定向修完复检。  
-它专门收拾静态检查看不见的东西：控制台未捕获报错、断掉的用户路径、布局与对比度问题，还有改动顺带弄坏的旧流程。  
-交付完整 Web 应用、复杂交互功能或关键重构时启用——这类活儿得盯着跑起来的页面才算数，编译日志不够。
+这是把 Google AI Studio Max Mode 内置 skill 复刻的一份，面向长程的许愿式编程：你说清想要的结果，Agent 从验收计划、单测、完整构建一路做到真实浏览器巡检。  
+目前还没实测过，先当早期复刻版看待。  
+交付完整 Web 应用、复杂交互功能或关键重构时启用。
 
 An interactive skill hub for Google AI Studio Max Mode: browse, configure, and export agent skills as `SKILL.md` or an `AGENTS.md` bundle.
 
