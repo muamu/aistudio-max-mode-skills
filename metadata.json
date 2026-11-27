@@ -1,0 +1,8 @@
+{
+  "name": "Skill Hub",
+  "description": "面向 AI Agent 工作流的技能中枢，内置 Max Mode 深度交付与闭环验证等默认 Skill，支持参数配置、SKILL.md 实时生成与自定义技能管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
