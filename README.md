@@ -1,4 +1,4 @@
-# AI Studio Max Mode Skill Hub
+# AI Studio Max Mode Skills
 
 An interactive skill hub for Google AI Studio Max Mode: browse, configure, and export agent skills as `SKILL.md` or an `AGENTS.md` bundle.
 
